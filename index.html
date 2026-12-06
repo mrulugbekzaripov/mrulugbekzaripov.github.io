@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Зарипов Улугбек Гуломович — Android-разработчик</title>
+<meta name="description" content="Портфолио Android-разработчика Улугбека Зарипова. Kotlin, AUREL для личных финансов и Live Subtitles для перевода речи.">
+<style>
+:root { color-scheme: dark; font-family: system-ui, sans-serif; background: #101520; color: #f2f5fc; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { width: min(100% - 2.5rem, 68rem); margin: auto; }
+header { padding: clamp(3rem, 10vw, 8rem) 0 3rem; border-bottom: 1px solid #394355; }
+h1 { font-size: clamp(2.4rem, 8vw, 5.5rem); line-height: 1.02; letter-spacing: -.05em; max-width: 13ch; margin: .4em 0; }
+h2 { font-size: 1.65rem; }
+h3 { font-size: 1.45rem; margin: .5rem 0; }
+p { line-height: 1.65; color: #c1ccdf; }
+.role, .tag { color: #c8f77a; font-weight: 650; }
+a { color: #c8f77a; text-underline-offset: .25em; }
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
+section { padding: 2rem 0 4rem; }
+.projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: 1rem; }
+article { background: #1b2332; border: 1px solid #364155; border-radius: 1.1rem; padding: 1.5rem; }
+.tag { font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+<header>
+<p class="role">Android-разработчик · Kotlin</p>
+<h1>Зарипов Улугбек Гуломович</h1>
+<p lang="en">Ulugbek Zaripov · Android Developer</p>
+<a href="https://github.com/mrulugbekzaripov">Профиль GitHub</a>
+</header>
+<section aria-labelledby="projects">
+<h2 id="projects">Проекты</h2>
+<div class="projects">
+<article>
+<span class="tag">Личные финансы</span>
+<h3>AUREL</h3>
+<p>Приложение для учёта расходов, доходов, счетов и долгов. Операции можно записывать короткими фразами, например «кофе 300».</p>
+</article>
+<article>
+<span class="tag">Перевод речи</span>
+<h3>Live Subtitles</h3>
+<p>Android-прототип распознаёт английскую речь из внутреннего аудио и показывает русские субтитры поверх других приложений. Захват звука — AudioPlaybackCapture, локальное распознавание — Whisper.</p>
+</article>
+</div>
+</section>
+</main>
+</body>
+</html>
